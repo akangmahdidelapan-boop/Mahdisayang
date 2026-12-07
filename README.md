@@ -1,3 +1,7 @@
+[![make.fun](https://make.fun/badge/best-point-and-click-game-20261206-2000.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000)
+[![rank](https://make.fun/badge/best-point-and-click-game-20261206-2000/akangmahdidelapan-boop/Mahdisayang/rank.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000)
+[![reward](https://make.fun/badge/best-point-and-click-game-20261206-2000/akangmahdidelapan-boop/Mahdisayang/reward.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000)
+
 # Milo and the Rain Lantern — Point & Click Game
 
 **Bounty:** make.fun — "Make the best point and click game" ($100, 50 places paid)
